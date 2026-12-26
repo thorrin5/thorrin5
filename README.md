@@ -47,7 +47,7 @@ BLIP-2 wins out of the box, but its evaluation on Flickr30K took 4,247 s against
 
 <img src="assets/studyapp-home.jpg" width="100%" alt="StudyApp home screen: a climber reaches the summit after finishing 31 of 31 cards for the day" />
 
-A flashcard app I designed and built for my own studying. It schedules reviews with the FSRS algorithm, plans them around exam dates and turns each day's cards into a climb to the summit. Runs as a Windows desktop app and as a PWA on the phone.
+A flashcard app I designed and built for my own studying. Two memory models can schedule the reviews: the FSRS-7 algorithm and RWKV, a pretrained neural network that runs on the device. The app compares how well each one predicts my answers and switches to the more accurate one. It also plans reviews around exam dates and turns each day's cards into a climb to the summit. Runs as a Windows desktop app and as a PWA on the phone.
 
 <table>
   <tr>
@@ -56,7 +56,7 @@ A flashcard app I designed and built for my own studying. It schedules reviews w
   </tr>
 </table>
 
-`Next.js` `TypeScript` `Electron` `Supabase` `Dexie`
+`Next.js` `TypeScript` `Electron` `Supabase` `Dexie` `FSRS-7` `RWKV`
 
 ## Emotion detection in five languages
 
