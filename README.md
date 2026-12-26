@@ -92,7 +92,7 @@ SemEval-2025 Task 11: a multilingual model that finds up to six emotions in a sh
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/senaro.jpg" width="100%" alt="Senaro" />
+      <img src="assets/senaro-bed.jpg" width="100%" alt="Senaro" />
       <h3>Senaro</h3>
       <p>Online shop for a furniture store that makes upholstered beds to order: product catalogue, bed configurator, cart and a content admin.</p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Python</code> <code>PHP</code></p>
