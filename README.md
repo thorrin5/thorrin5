@@ -64,7 +64,7 @@ A flashcard app I designed and built for my own studying. Two memory models can 
 
 SemEval-2025 Task 11: a multilingual model that finds up to six emotions in a short text. I implemented and ran the second-stage experiments in a team of four. Mean macro-F1 rose from 0.57 for the baseline to **0.72**.
 
-We trained a version that also covers Slovak and deployed it as a **working public web app**. You type a sentence and it shows the probability of each emotion. It was deployed on Azure with Docker and HTTPS, and a tester from outside the team tried it on their own sentences.
+We trained a version that also covers Slovak and deployed it as a **working public web app**. You type a sentence and it shows the probability of each emotion. It was deployed on Azure with Docker and HTTPS, and a tester from outside the team tried it on their own sentences. **[Try the live app →](https://rozpoznavanie-emocii.denmarkeast.cloudapp.azure.com)**
 
 <table>
   <tr>
