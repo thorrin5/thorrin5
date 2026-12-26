@@ -60,11 +60,20 @@ A flashcard app I designed and built for my own studying. Two memory models can 
 
 ## Emotion detection in five languages
 
-<img src="assets/emotions.png" width="70%" alt="Macro-F1 per language, baseline against the final model" />
+<img src="assets/emotions-app.png" width="100%" alt="The deployed web app: an English sentence is recognised as fear, with a probability for each emotion" />
 
 SemEval-2025 Task 11: a multilingual model that finds up to six emotions in a short text. I implemented and ran the second-stage experiments in a team of four. Mean macro-F1 rose from 0.57 for the baseline to **0.72**.
 
-`PyTorch` `XLM-RoBERTa` `Transformers`
+We trained a version that also covers Slovak and deployed it as a **working public web app**. You type a sentence and it shows the probability of each emotion. It was deployed on Azure with Docker and HTTPS, and a tester from outside the team tried it on their own sentences.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/emotions-app-sk.png" width="100%" alt="The web app in Slovak" /><br /><sub>The app in Slovak</sub></td>
+    <td width="50%" valign="top"><img src="assets/emotions.png" width="100%" alt="Macro-F1 per language, baseline against the final model" /><br /><sub>Macro-F1 per language, baseline against the final model</sub></td>
+  </tr>
+</table>
+
+`PyTorch` `XLM-RoBERTa` `Transformers` `FastAPI` `Docker` `Azure`
 
 ## Robotics
 
